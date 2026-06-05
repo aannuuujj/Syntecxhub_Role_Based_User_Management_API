@@ -1,16 +1,16 @@
 # Role-Based User Management API
 
-A secure backend REST API that implements user authentication, authorization, and role-based access control (RBAC) using Node.js, Express.js, MongoDB Atlas, and JWT.
+A secure backend REST API implementing authentication, authorization, and Role-Based Access Control (RBAC) using Node.js, Express.js, MongoDB Atlas, JWT, and bcryptjs.
 
 ## Overview
 
-This project demonstrates how modern applications manage user access through authentication and authorization mechanisms. It includes secure login and registration workflows, JWT-based authentication, and admin-only operations for user management.
+This project demonstrates how modern applications manage user access through secure authentication and authorization mechanisms. It includes user registration, login functionality, JWT-based authentication, protected routes, and admin-only operations for managing users.
 
 ## Features
 
 * User Registration
 * User Login
-* Password Hashing with bcryptjs
+* Password Hashing using bcryptjs
 * JWT Authentication
 * Role-Based Access Control (Admin/User)
 * Protected Routes
@@ -28,6 +28,28 @@ This project demonstrates how modern applications manage user access through aut
 * JWT (JSON Web Token)
 * bcryptjs
 * dotenv
+
+## Installation
+
+```bash
+git clone https://github.com/aannuuujj/Syntecxhub_Role_Based_User_Management_API.git
+
+cd Syntecxhub_Role_Based_User_Management_API
+
+npm install
+
+npm start
+```
+
+## Environment Variables
+
+Create a `.env` file in the root directory and add:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret_key
+PORT=5000
+```
 
 ## API Endpoints
 
@@ -66,7 +88,10 @@ Through this project, I gained practical experience with:
 * MongoDB Integration
 * REST API Development
 * Role-Based Access Control
+* Backend Application Security
 
 ## Author
 
-Anuj Suryawanshi
+**Anuj Suryawanshi**
+
+Software Developer focused on backend systems, authentication workflows, and modern web applications.
